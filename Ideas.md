@@ -1,3 +1,5 @@
+# Monopoly
+
 Cheating Ideas:
 
  * manipulate the dice (by holding over a light sensor and shaking the phone)
